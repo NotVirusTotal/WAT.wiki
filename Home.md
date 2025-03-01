@@ -13,14 +13,14 @@
 
 Follow these steps to install WAT:
 
-1. Download the `wat.exe` from the [releases page](link to releases).
+1. Download the `wat.exe` from the [releases page](https://github.com/NotVirusTotal/WAT/releases/tag/1.0.0).
 2. Run the installer and follow the instructions.
 3. Once installed, you can open the WAT terminal or CMD and start using it.
 
 ## Contributing
 
-Contributions are welcome! Please follow the guidelines in the [CONTRIBUTING.md](link to contributing guide) to submit issues or pull requests.
+Contributions are welcome! Please follow the guidelines in the [CONTRIBUTING.md](https://github.com/NotVirusTotal/WAT/blob/main/CONTRIBUTING.md) to submit issues or pull requests.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](link to license) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/NotVirusTotal/WAT/blob/main/LICENSE) file for details.
