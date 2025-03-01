@@ -7,7 +7,7 @@
 - Execute standard CMD commands.
 - Customizable user interface.
 
-![](![WAT ICON](https://drive.google.com/uc?export=view&id=1oXCzdq6XUgyCnG9VrU184AYOV_h744ej))
+[WAT ICON](https://drive.google.com/uc?export=view&id=1oXCzdq6XUgyCnG9VrU184AYOV_h744ej))
 
 ## Installation
 
